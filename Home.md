@@ -1,1 +1,1 @@
-Welcome to the hobaint wiki!
+[Add hobaint custom function](https://github.com/hobrin/hobaint/wiki/Add-new-hobaint-'function')
